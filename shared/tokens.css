@@ -1,0 +1,64 @@
+/* HDT design tokens. Shared by v1-apple and v2-retro. */
+:root {
+  /* Brand colour (exact values from the brand sheet) */
+  --hdt-blue: #00B0F0;   /* accents, links, active states, nodes. Text only at 19px+ or bold. */
+  --hdt-gray: #A6A6A6;   /* hairlines, rules, display numerals. Never body text. */
+  --ink: #1D2833;        /* primary text */
+  --ink-2: #5D6B78;      /* secondary text (AA on white) */
+  --sky: #7FD6F7;        /* rare highlight tint */
+  --bg: #FFFFFF;
+  --line: #E6EAEE;
+  --logo-ink: #2E3A46;   /* matches the logo wordmark */
+  --link-line: #B7C1CA;  /* matches the logo network links */
+  /* Note: #00B0F0 on white is 2.5:1, below the 3:1 large-text minimum.
+     Blue is used for fills, underlines, nodes and the caret. Text on blue uses --ink (6:1). */
+
+  /* Type families */
+  --font-display: "Inter Tight", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-text: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  /* Type scale */
+  --fs-display: clamp(48px, 8vw, 112px);
+  --fs-h2: clamp(36px, 5.5vw, 72px);
+  --fs-h3: clamp(24px, 2.6vw, 34px);
+  --fs-lead: clamp(19px, 1.6vw, 22px);
+  --fs-body: 18px;
+  --fs-small: 15px;
+  --fs-mono: 13px;
+  --lh-body: 1.5;
+  --tracking-display: -0.03em;
+  --measure: 60ch;
+
+  /* Spacing, 8px grid */
+  --s-1: 8px;
+  --s-2: 16px;
+  --s-3: 24px;
+  --s-4: 32px;
+  --s-5: 40px;
+  --s-6: 48px;
+  --s-8: 64px;
+  --s-10: 80px;
+  --s-12: 96px;
+  --s-16: 128px;
+  --s-20: 160px;
+  --gutter: clamp(24px, 5vw, 80px);
+  --max: 1280px;
+
+  /* Radii */
+  --r-sm: 8px;
+  --r-md: 16px;
+  --r-lg: 24px;
+  --r-pill: 999px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-1: 400ms;
+  --dur-2: 600ms;
+  --dur-3: 900ms;
+
+  /* Focus */
+  --focus: 2px solid var(--hdt-blue);
+  --focus-offset: 2px;
+}
